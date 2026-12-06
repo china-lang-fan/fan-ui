@@ -1,4 +1,4 @@
-[项目]
-名称 = "fan-ui"
-版本 = "0.1.0"
-描述 = "凡语言原生桌面 GUI 库：纯凡语言经 FFI 驱动 IUP，支持 Linux/macOS/Windows"
+["项目"]
+"名称" = "fan-ui"
+"版本" = "0.1.0"
+"描述" = "凡语言原生桌面 GUI 库：纯凡语言经 FFI 驱动 IUP，支持 Linux/macOS/Windows"
