@@ -1,18 +1,14 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# 凡语言模块管理产物
+依赖/
+fan.lock
 
-# Other files and folders
-.settings/
+# 测试与运行产物
+*.log
+out/
+dist/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# 系统与编辑器杂物
+.DS_Store
+.idea/
+.vscode/
+*.swp
